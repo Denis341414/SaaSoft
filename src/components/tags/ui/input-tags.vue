@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { InputText } from "primevue";
-import type { teg } from "../../../types/IAccount";
 
 const model = defineModel<string>();
 </script>

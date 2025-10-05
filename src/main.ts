@@ -1,9 +1,10 @@
 import { createApp } from "vue";
+import { PrimeVue } from "@primevue/core";
+import { createPinia } from "pinia";
 import "./style.css";
 import App from "./App.vue";
-import { createPinia } from "pinia";
 import Aura from "@primeuix/themes/aura";
-import { PrimeVue } from "@primevue/core";
+import { ToastService } from "primevue";
 
 const app = createApp(App);
 app.use(createPinia());
@@ -15,5 +16,6 @@ app.use(PrimeVue, {
     },
   },
 });
+app.use(ToastService);
 
 app.mount("#app");
